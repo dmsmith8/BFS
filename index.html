@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BFS</title>
+    <script src="graph.js" defer></script>
+    <link rel="stylesheet" href="graph.css">
+</head>
+<body>
+    <div id="graph">
+
+    </div>
+    <div id="input">
+        <fieldset id="start">
+            <legend>Start Position</legend>
+            <label for="x">x:</label>
+            <input type="number" id="startX" value="0">
+            <label for="y">y:</label>
+            <input type="number" id="startY" value="0">
+            <input type="button" value="Update Value" id="startUpdate">
+        </fieldset>
+        <fieldset id="end">
+            <legend>End Position</legend>
+            <label for="x">x:</label>
+            <input type="number" id="endX" value="5">
+            <label for="y">y:</label>
+            <input type="number" id="endY" value="5">
+            <input type="button" value="Update Value" id="endUpdate">
+        </fieldset>
+        <fieldset id="graphSize">
+            <legend>Graph Size</legend>
+            <label for="x">x:</label>
+            <input type="number" id="width" value="6">
+            <label for="y">y:</label>
+            <input type="number" id="length" value="6">
+            <input type="button" value="Update Value" id="graphUpdate">
+        </fieldset>
+             <input type="button" id="execute" value="Execute BFS">
+    </div>
+</body>
+</html>
